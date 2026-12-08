@@ -1,5 +1,7 @@
 # RegLens — AI Automation Regulatory Audit & Optimizer
 
+**Live App:** https://cvanderkooij-fte.github.io/reglens/
+
 Interactive **Dutch (`NL`) & English (`EN`)** regulatory audit, what-if workflow optimizer, and visual cross-regulatory dependency map for European AI automation workflows.
 
 Grounded in primary EU & Dutch legal frameworks (as of December 2026):
