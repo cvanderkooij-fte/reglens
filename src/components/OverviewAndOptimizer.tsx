@@ -12,6 +12,7 @@ import {
   Download,
   GitBranch,
   RotateCcw,
+  Save,
   ShieldCheck,
   SlidersHorizontal,
   Sparkles,
@@ -47,6 +48,7 @@ interface OverviewAndOptimizerProps {
   onUpdateProfile: (patch: Partial<WorkflowProfile>) => void;
   onPinBaseline: () => void;
   onRevertToBaseline: () => void;
+  onOpenSaveLoad: () => void;
   onInspectNodeOnGraph: (nodeId: string) => void;
   onJumpToStep: (stepId: number) => void;
 }
@@ -59,6 +61,7 @@ export const OverviewAndOptimizer: React.FC<OverviewAndOptimizerProps> = ({
   onUpdateProfile,
   onPinBaseline,
   onRevertToBaseline,
+  onOpenSaveLoad,
   onInspectNodeOnGraph,
   onJumpToStep,
 }) => {
@@ -202,6 +205,14 @@ export const OverviewAndOptimizer: React.FC<OverviewAndOptimizerProps> = ({
         </div>
 
         <div className="flex flex-wrap items-center gap-2">
+          <button
+            type="button"
+            onClick={onOpenSaveLoad}
+            className="inline-flex items-center gap-1.5 rounded-xl border border-indigo-200 bg-indigo-50 px-3 py-2 text-xs font-semibold text-indigo-900 hover:bg-indigo-100 transition"
+          >
+            <Save className="h-3.5 w-3.5 text-indigo-600" />
+            {isNl ? 'Audit Opslaan / Laden' : 'Save / Load Audit'}
+          </button>
           <button
             type="button"
             onClick={onPinBaseline}
